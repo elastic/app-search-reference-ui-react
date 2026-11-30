@@ -1,3 +1,5 @@
+**App Search was discontinued with Elasticsearch 9.0. See companion [blog](https://www.elastic.co/blog/app-search-to-elasticsearch).**
+
 ## Contents
 
 - [Getting started](#getting-started-)
